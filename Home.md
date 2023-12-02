@@ -6,3 +6,5 @@ This script will try use only standard libraries in python to minimize requireme
 
 ## Requirements
 * Python
+
+## Creating a custom configuration insights.
